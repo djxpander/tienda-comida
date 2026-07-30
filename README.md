@@ -1,6 +1,6 @@
 # FOGÓN — Tienda online para locales de comida
 
-App web para que un local de comida reciba pedidos online: menú, carrito y confirmación de pedido.
+App con tienda pública + backend + panel de administración.
 
 ## Cómo correrlo
 
@@ -9,16 +9,29 @@ npm install
 npm run dev
 ```
 
-Abrí la URL que muestra Vite (por defecto `http://localhost:5173`).
+- Tienda: http://localhost:5173
+- Admin: http://localhost:5173/admin
+- API: http://localhost:3001
 
-## Build de producción
+### Acceso admin
+
+- Usuario: `admin`
+- Contraseña: `fogon123`
+
+## Qué podés configurar en /admin
+
+- Productos (nombre, descripción, precio, stock, categoría)
+- Imagen por producto (se muestra en la tienda)
+- Horarios de atención
+- Métodos de pago
+- Promos
+- Cupones de descuento
+- Pedidos recibidos
+
+## Scripts
 
 ```bash
-npm run build
-npm run preview
+npm run dev      # API + frontend juntos
+npm run build    # build de producción
+npm start        # sirve API (+ frontend si ya corriste build)
 ```
-
-## Stack
-
-- React + TypeScript
-- Vite

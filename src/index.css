@@ -706,3 +706,339 @@ a {
     aspect-ratio: 16 / 11;
   }
 }
+
+.open-pill {
+  display: inline-flex;
+  margin-top: 1.1rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  opacity: 0;
+  animation: rise 0.9s ease forwards 0.8s;
+}
+
+.open-pill.is-open {
+  background: rgba(149, 213, 178, 0.22);
+  color: var(--mint);
+}
+
+.open-pill.is-closed {
+  background: rgba(214, 40, 40, 0.22);
+  color: #ffb4b4;
+}
+
+.promo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.promo-chip {
+  display: grid;
+  gap: 0.15rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  max-width: 280px;
+}
+
+.promo-chip span {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.stock-line {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.muted {
+  color: var(--ink-soft);
+}
+
+.error-text {
+  color: var(--chili);
+  font-weight: 600;
+}
+
+.checkout-box {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.checkout-box label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.checkout-box input,
+.checkout-box select,
+.admin-card input,
+.admin-card textarea,
+.admin-card select,
+.admin-login input {
+  width: 100%;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 0.7rem 0.8rem;
+  background: white;
+  color: var(--ink);
+}
+
+.coupon-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+}
+
+.coupon-ok {
+  margin: 0;
+  color: var(--forest);
+  font-weight: 700;
+}
+
+.cart-summary.soft {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-top: -0.4rem;
+}
+
+.btn-ghost-dark {
+  background: transparent;
+  border: 1.5px solid var(--line);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:disabled,
+.add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.admin-shell {
+  min-height: 100vh;
+  padding: 1.25rem clamp(1rem, 3vw, 2rem) 3rem;
+}
+
+.admin-login {
+  width: min(420px, 100%);
+  margin: 10vh auto 0;
+  display: grid;
+  gap: 0.85rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem;
+}
+
+.admin-login h1 {
+  margin: 0;
+  font-family: var(--font-display);
+}
+
+.admin-login p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.admin-login label,
+.admin-card label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.admin-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.admin-top strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.admin-top span,
+.admin-top a {
+  color: var(--ink-soft);
+}
+
+.admin-top-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.admin-tabs button {
+  border: 1.5px solid var(--line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.55rem 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.admin-tabs button.active {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: white;
+}
+
+.admin-msg {
+  background: rgba(27, 67, 50, 0.1);
+  color: var(--forest);
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.admin-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.admin-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.2rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.admin-card h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+}
+
+.admin-row {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin-product {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-product img,
+.admin-preview {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--bg-deep);
+}
+
+.admin-preview {
+  width: min(220px, 100%);
+  height: 140px;
+}
+
+.admin-product p {
+  margin: 0.15rem 0 0;
+}
+
+.admin-product-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.admin-product-actions button,
+.admin-simple-row button {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-hour {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.admin-simple-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-simple-row p {
+  margin: 0.2rem 0 0;
+}
+
+.check {
+  display: flex !important;
+  align-items: center;
+  gap: 0.55rem;
+  grid-template-columns: none !important;
+}
+
+.check input {
+  width: auto !important;
+}
+
+@media (min-width: 900px) {
+  .admin-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .admin-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .admin-product {
+    grid-template-columns: 72px 1fr auto;
+  }
+
+  .admin-product-actions {
+    grid-column: auto;
+    flex-direction: column;
+  }
+}
